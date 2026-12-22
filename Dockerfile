@@ -18,6 +18,7 @@ ENV PORT=3000
 ENV DATABASE_URL="file:/data/aritma.db"
 ENV STORAGE_ROOT="/data/uploads"
 ENV SEED_ON_EMPTY="true"
+ENV SITE_LOCKED="true"
 
 RUN apt-get update -y && apt-get install -y openssl && rm -rf /var/lib/apt/lists/*
 
