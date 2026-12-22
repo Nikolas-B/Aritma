@@ -1,0 +1,9 @@
+node_modules
+.next
+prisma/aritma.db
+prisma/aritma.db-*
+storage/uploads
+.git
+.env
+.env.local
+*.log

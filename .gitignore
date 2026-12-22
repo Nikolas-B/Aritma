@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+prisma/aritma.db
+prisma/aritma.db-journal
+prisma/aritma.db-wal
+prisma/aritma.db-shm
+storage/uploads/
+.env
+.env.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts

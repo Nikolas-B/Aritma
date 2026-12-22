@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: aritma
+    runtime: docker
+    region: frankfurt
+    plan: starter
+    disk:
+      name: aritma-data
+      mountPath: /data
+      sizeGB: 5
+    envVars:
+      - key: DATABASE_URL
+        value: file:/data/aritma.db
+      - key: STORAGE_ROOT
+        value: /data/uploads
+      - key: APP_URL
+        value: https://www.aritma.gr
+      - key: ALLOW_STUDENT_DM
+        value: "false"
+      - key: SEED_ON_EMPTY
+        value: "true"
+      - key: SESSION_SECRET
+        generateValue: true

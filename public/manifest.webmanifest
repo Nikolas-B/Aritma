@@ -1,0 +1,17 @@
+{
+  "name": "Aritma — Mathematics, connected.",
+  "short_name": "aritma.",
+  "description": "Private full-stack digital workspace for mathematics educators and students.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#3B4CCA",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
