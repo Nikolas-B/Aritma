@@ -22,7 +22,7 @@ export function middleware(req: NextRequest) {
   // Block all API routes while site is closed
   if (pathname.startsWith("/api/")) {
     return NextResponse.json(
-      { error: "Το aritma. βρίσκεται σε προετοιμασία και δεν είναι ακόμα διαθέσιμο." },
+      { error: "aritma. is coming soon." },
       { status: 503 }
     );
   }

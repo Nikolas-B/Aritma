@@ -14,16 +14,15 @@ export default function ComingSoonPage() {
 
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EDFFB8] text-[#4C6504] text-xs font-extrabold border border-[#B9DB51]">
           <Lock className="w-3.5 h-3.5" />
-          Κλειστό για το κοινό — Υπό προετοιμασία
+          Private Preview — Under Construction
         </div>
 
         <div className="space-y-2">
           <h1 className="text-3xl font-extrabold tracking-tight text-ink">
-            Ερχόμαστε σύντομα!
+            Coming Soon
           </h1>
           <p className="text-sm text-ink-secondary leading-relaxed">
-            Η ψηφιακή τάξη <strong>aritma.</strong> ετοιμάζεται. Πολύ σύντομα οι μαθητές θα
-            λάβουν τον προσωπικό τους σύνδεσμο πρόσκλησης.
+            <strong>aritma.</strong> is currently being prepared. We will be launching shortly.
           </p>
         </div>
 
